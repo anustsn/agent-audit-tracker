@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-23T14:01:21Z",
+ "checked_at": "2026-11-30T09:22:37Z",
  "process_refs": [
   "rfc2119",
   "rfc8174",
@@ -552,7 +552,7 @@
    "state": "Active",
    "std_level": "",
    "group": "rats",
-   "rev": "06"
+   "rev": "07"
   },
   "draft-ietf-wimse-aims": {
    "title": "AI Identity Management System",
@@ -608,7 +608,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "02"
+   "rev": "03"
   },
   "draft-liu-oauth-authorization-evidence": {
    "title": "Authorization Evidence and Audit Trail for OAuth 2.0 Access Tokens",
@@ -671,7 +671,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "01"
+   "rev": "02"
   },
   "draft-veridom-omp": {
    "title": "Operating Model Protocol (OMP) Core -- Version 02: Invariant 3 -- Verifiable Delegation Binding",
