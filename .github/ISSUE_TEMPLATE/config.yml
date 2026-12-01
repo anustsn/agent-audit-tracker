@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/anustsn/agent-audit-tracker/blob/main/CONTRIBUTING.md
+    about: What is in scope, what makes a correction actionable, and the rules for editing data.
+  - name: Data dictionary
+    url: https://github.com/anustsn/agent-audit-tracker/blob/main/DATA_DICTIONARY.md
+    about: Every data file and field, and which of the three layers it belongs to.
+  - name: What this tracker covers
+    url: https://anustsn.github.io/agent-audit-tracker/#/about
+    about: The 11 tracked areas, and what is explicitly out of scope.
