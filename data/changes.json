@@ -173,5 +173,19 @@
     "field": "version",
     "old": "1f91d49",
     "new": "fc5ae96"
+  },
+  {
+    "date": "2026-12-07",
+    "id": "otel-genai",
+    "field": "version",
+    "old": "81b5d43",
+    "new": "f692985"
+  },
+  {
+    "date": "2026-12-07",
+    "id": "mcp-spec",
+    "field": "version",
+    "old": "fc5ae96",
+    "new": "1df64b2"
   }
 ]

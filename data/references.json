@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T13:48:39Z",
+ "checked_at": "2026-12-07T09:21:44Z",
  "process_refs": [
   "rfc2119",
   "rfc8174",
@@ -462,7 +462,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "03"
+   "rev": "04"
   },
   "draft-chueayen-attestation-receipts": {
    "title": "Enforcement Attestation Receipts for AI Inference and Agent Action Decisions",
@@ -657,14 +657,14 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "06"
+   "rev": "08"
   },
   "draft-thaha-wimse-agent-evidence-binding": {
    "title": "Evidence Binding for AI Agent Credentials",
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "03"
+   "rev": "04"
   },
   "draft-uppalapati-wimse-pq-agent-identity": {
    "title": "Post-Quantum Requirements for Software and AI Agent Identity",
