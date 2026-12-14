@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07T09:21:44Z",
+ "checked_at": "2026-12-14T15:11:43Z",
  "process_refs": [
   "rfc2119",
   "rfc8174",
@@ -10,7 +10,7 @@
   "ietf-aat": {
    "error": "",
    "current": {
-    "doc": "draft-sharif-agent-audit-trail-11",
+    "doc": "draft-sharif-agent-audit-trail-12",
     "refs": [
      {
       "target": "bcp14",
@@ -469,7 +469,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "05"
+   "rev": "06"
   },
   "draft-ehstand-oversight-acts": {
    "title": "Terminology for Human Oversight Acts in Automated and Agentic Systems",
@@ -643,7 +643,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "04"
+   "rev": "06"
   },
   "draft-sharif-mcps-secure-mcp": {
    "title": "MCPS: Cryptographic Security Layer for the Model Context Protocol",
@@ -664,7 +664,7 @@
    "state": "Active",
    "std_level": "",
    "group": "none",
-   "rev": "04"
+   "rev": "05"
   },
   "draft-uppalapati-wimse-pq-agent-identity": {
    "title": "Post-Quantum Requirements for Software and AI Agent Identity",
