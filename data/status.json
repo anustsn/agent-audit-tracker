@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-14T15:11:43Z",
+  "checked_at": "2026-12-21T06:46:25Z",
   "sources": {
     "otel-genai": {
-      "version": "c37ec80",
-      "sha": "c37ec80",
+      "version": "2c35770",
+      "sha": "2c35770",
       "state": "latest commit",
-      "updated": "2026-12-13",
-      "message": "Rewrite reference evaluation instructions as reference coverage rules (#835)",
+      "updated": "2026-12-19",
+      "message": "Instruction audit: Name every affected signal in changelog fragments (#894)",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "otel-pr-350": {
       "version": "open (draft)",
       "state": "open (draft)",
-      "updated": "2026-11-23",
-      "updated_full": "2026-11-23T18:43:05Z",
+      "updated": "2026-12-15",
+      "updated_full": "2026-12-15T16:35:38Z",
       "title": "Add gen_ai.agent.identity.id and gen_ai.agent.identity.name: agent identity distinct from the deployed resource",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "otel-core-4022": {
@@ -31,7 +31,7 @@
       "updated": "2026-10-08",
       "title": "Semantic conventions for IAM",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "ietf-aat": {
@@ -46,7 +46,7 @@
       "doc_type": "Individual Internet-Draft",
       "doc_type_source": "IETF Datatracker (group type)",
       "source": "IETF Datatracker API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "ietf-aims": {
@@ -61,7 +61,7 @@
       "doc_type": "WG Internet-Draft",
       "doc_type_source": "IETF Datatracker (group type)",
       "source": "IETF Datatracker API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "ietf-gilda": {
@@ -76,7 +76,7 @@
       "doc_type": "Individual Internet-Draft",
       "doc_type_source": "IETF Datatracker (group type)",
       "source": "IETF Datatracker API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "ietf-munoz": {
@@ -91,7 +91,7 @@
       "doc_type": "Individual Internet-Draft",
       "doc_type_source": "IETF Datatracker (group type)",
       "source": "IETF Datatracker API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "nist-nccoe": {
@@ -101,7 +101,7 @@
       "updated": "2026-10-29",
       "message": "adds second blog post",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "owasp-asi": {
@@ -109,7 +109,7 @@
       "state": "checked by hand",
       "updated": "2026-11-13",
       "source": "checked by hand",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "owasp-mcp": {
@@ -119,7 +119,7 @@
       "updated": "2026-07-29",
       "message": "Merge pull request #38 from EricFinland/mcp03-static-detection-indicators",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "iso-27001-a815": {
@@ -127,7 +127,7 @@
       "state": "checked by hand",
       "updated": "2026-11-20",
       "source": "checked by hand",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "pci-dss-10": {
@@ -135,7 +135,7 @@
       "state": "checked by hand",
       "updated": "2026-11-16",
       "source": "checked by hand",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "rfc-8693": {
@@ -150,7 +150,7 @@
       "doc_type": "RFC (Proposed Standard)",
       "doc_type_source": "RFC Editor",
       "source": "RFC Editor",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "rfc-9449": {
@@ -165,7 +165,7 @@
       "doc_type": "RFC (Proposed Standard)",
       "doc_type_source": "RFC Editor",
       "source": "RFC Editor",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "rfc-9943": {
@@ -180,17 +180,17 @@
       "doc_type": "RFC (Proposed Standard)",
       "doc_type_source": "RFC Editor",
       "source": "RFC Editor",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "mcp-spec": {
-      "version": "583690b",
-      "sha": "583690b",
+      "version": "4f01812",
+      "sha": "4f01812",
       "state": "latest commit",
-      "updated": "2026-12-14",
-      "message": "docs: move Mattt Zmuda to Swift SDK emeritus (#3651)",
+      "updated": "2026-12-19",
+      "message": "docs: add Strands Agents, mcp-use Events and fast-agent Skills to the client matrix (#3664)",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "a2a-spec": {
@@ -200,7 +200,7 @@
       "updated": "2026-07-21",
       "message": "fix(proto): correct gRPC URL example in AgentInterface (#1997)",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "nist-800-53": {
@@ -210,7 +210,7 @@
       "updated": "2026-10-22",
       "message": "Publishing auto-converted artifacts [skip ci]",
       "source": "GitHub REST API",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     },
     "eu-ai-act": {
@@ -218,7 +218,7 @@
       "state": "checked by hand",
       "updated": "2026-11-20",
       "source": "checked by hand",
-      "checked_at": "2026-12-14T15:11:43Z",
+      "checked_at": "2026-12-21T06:46:25Z",
       "error": ""
     }
   },
@@ -294,6 +294,19 @@
       ],
       "first_seen": "2026-11-17",
       "url": "https://datatracker.ietf.org/doc/draft-baek-audit-absence-claims/"
+    },
+    {
+      "name": "draft-chambers-agent-tool-gate",
+      "title": "Execution-Time Gate Decisions for Agent Tool Calls",
+      "version": "-00",
+      "updated": "2026-12-17",
+      "state": "Active",
+      "group": "none",
+      "cites": [
+        "draft-ietf-wimse-aims"
+      ],
+      "first_seen": "2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-chambers-agent-tool-gate/"
     },
     {
       "name": "draft-chueayen-attestation-receipts",
@@ -390,8 +403,8 @@
     {
       "name": "draft-garg-audit-authorization-in-force",
       "title": "Evidence for Evaluating Changing Authorization: A Payments Case",
-      "version": "-00",
-      "updated": "2026-12-07",
+      "version": "-02",
+      "updated": "2026-12-16",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -417,8 +430,8 @@
     {
       "name": "draft-gruszka-audit-decision-receipts",
       "title": "Decision Receipts for Approvals, Declined Actions and Executed Actions in Agent Audit Records",
-      "version": "-14",
-      "updated": "2026-12-04",
+      "version": "-15",
+      "updated": "2026-12-20",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -426,6 +439,19 @@
       ],
       "first_seen": "2026-11-17",
       "url": "https://datatracker.ietf.org/doc/draft-gruszka-audit-decision-receipts/"
+    },
+    {
+      "name": "draft-harber-identity-interaction-boundary",
+      "title": "Identity at the Interaction Boundary in AI Systems",
+      "version": "-00",
+      "updated": "2026-12-15",
+      "state": "Active",
+      "group": "none",
+      "cites": [
+        "draft-ietf-wimse-aims"
+      ],
+      "first_seen": "2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-harber-identity-interaction-boundary/"
     },
     {
       "name": "draft-heigh-wimse-workload-identity-metadata",
@@ -469,6 +495,19 @@
       "url": "https://datatracker.ietf.org/doc/draft-izmaylov-agent-permission-receipts/"
     },
     {
+      "name": "draft-kmbr-wimse-agent-directive-signing",
+      "title": "Cryptographic Signing and Verification of Agent Directives",
+      "version": "-00",
+      "updated": "2026-12-18",
+      "state": "Active",
+      "group": "none",
+      "cites": [
+        "draft-ietf-wimse-aims"
+      ],
+      "first_seen": "2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-kmbr-wimse-agent-directive-signing/"
+    },
+    {
       "name": "draft-konda-agentproto-evaluation-state",
       "title": "Preserving Evaluation State in Agent Protocol Decisions",
       "version": "-03",
@@ -495,18 +534,17 @@
       "url": "https://datatracker.ietf.org/doc/draft-le-agent-passport/"
     },
     {
-      "name": "draft-lemonnier-scitt-decision-provenance",
-      "title": "Decision Provenance for SCITT: binding software releases and agent actions to the decisions behind them",
-      "version": "-03",
-      "updated": "2026-11-17",
+      "name": "draft-lee-orprg-permit-receipts",
+      "title": "Permit Receipts for Permit-Before-Commit Authorization of AI-Agent and Workload External Effects",
+      "version": "-01",
+      "updated": "2026-12-14",
       "state": "Active",
       "group": "none",
       "cites": [
-        "draft-gilda-audit-agent-audit-record",
         "draft-ietf-wimse-aims"
       ],
-      "first_seen": "2026-11-17",
-      "url": "https://datatracker.ietf.org/doc/draft-lemonnier-scitt-decision-provenance/"
+      "first_seen": "2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-lee-orprg-permit-receipts/"
     },
     {
       "name": "draft-levi-agent-certification",
@@ -524,8 +562,8 @@
     {
       "name": "draft-luna-eagf-agent-delegation-semantics",
       "title": "Semantic Governance Requirements for AI Agent Delegation and Handoff",
-      "version": "-04",
-      "updated": "2026-11-30",
+      "version": "-05",
+      "updated": "2026-12-16",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -538,8 +576,8 @@
     {
       "name": "draft-manyfolks-agentproto-arch",
       "title": "Architecture for AI Agent Communications on the Internet",
-      "version": "-00",
-      "updated": "2026-10-30",
+      "version": "-01",
+      "updated": "2026-12-15",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -682,8 +720,8 @@
     {
       "name": "draft-pandey-agent-identity",
       "title": "Session-Scoped Authorization for AI Agents: A Per-Tool-Call Authorization Profile Building on WIMSE and OAuth",
-      "version": "-02",
-      "updated": "2026-12-06",
+      "version": "-03",
+      "updated": "2026-12-16",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -721,8 +759,8 @@
     {
       "name": "draft-romo-scitt-agentic-commerce-receipts",
       "title": "Post-Quantum Verifiable Receipts for Agentic Commerce: A SCITT Profile",
-      "version": "-00",
-      "updated": "2026-12-12",
+      "version": "-01",
+      "updated": "2026-12-17",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -892,8 +930,8 @@
     {
       "name": "draft-thaha-scitt-agent-execution-evidence",
       "title": "Agent Execution Evidence: A SCITT Profile for Verifiable Records of AI Agent Runs",
-      "version": "-03",
-      "updated": "2026-12-03",
+      "version": "-04",
+      "updated": "2026-12-14",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -1003,8 +1041,8 @@
     {
       "name": "draft-zly-aibsn-agent-status",
       "title": "The AIBSN Registry: Public Status Records for AI Agents",
-      "version": "-02",
-      "updated": "2026-11-26",
+      "version": "-03",
+      "updated": "2026-12-15",
       "state": "Active",
       "group": "none",
       "cites": [
@@ -1019,10 +1057,10 @@
     "otel-genai": {
       "error": "",
       "current": {
-        "short": "c37ec80",
-        "sha": "c37ec80b6385268a4d1ea33e1ccc0ce516eb7e05",
-        "url": "https://github.com/open-telemetry/semantic-conventions-genai/tree/c37ec80b6385268a4d1ea33e1ccc0ce516eb7e05",
-        "date": "2026-12-13T22:26:22Z"
+        "short": "2c35770",
+        "sha": "2c35770e684f65ff2eb5f84328e7360cd824d8d3",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/tree/2c35770e684f65ff2eb5f84328e7360cd824d8d3",
+        "date": "2026-12-19T23:10:43Z"
       }
     },
     "otel-pr-350": {
@@ -1030,7 +1068,7 @@
       "current": {
         "head_sha": "ce7dd36ed38b5822de5e615401b5ae4b05a3f888",
         "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/350",
-        "updated": "2026-11-23T18:43:05Z"
+        "updated": "2026-12-15T16:35:38Z"
       }
     },
     "otel-core-4022": {
@@ -1131,10 +1169,10 @@
     "mcp-spec": {
       "error": "",
       "current": {
-        "short": "583690b",
-        "sha": "583690ba12fa3fd1c30a316495151226ac37f090",
-        "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/tree/583690ba12fa3fd1c30a316495151226ac37f090",
-        "date": "2026-12-14T12:13:27Z"
+        "short": "4f01812",
+        "sha": "4f01812225e7f3862d9ebf19de6b8e173e253102",
+        "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/tree/4f01812225e7f3862d9ebf19de6b8e173e253102",
+        "date": "2026-12-19T01:37:07Z"
       }
     },
     "a2a-spec": {

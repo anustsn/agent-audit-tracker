@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T15:11:43Z",
+ "checked_at": "2026-12-21T06:46:25Z",
  "process_refs": [
   "rfc2119",
   "rfc8174",
@@ -521,7 +521,7 @@
   },
   "draft-ietf-oauth-identity-chaining": {
    "title": "OAuth Identity and Authorization Chaining Across Domains",
-   "state": "Active",
+   "state": "RFC",
    "std_level": "",
    "group": "oauth",
    "rev": "17"
